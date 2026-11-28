@@ -13,7 +13,7 @@ uploaded to ThingSpeak using Wi-Fi.
 ## Hardware Components
 - ESP8266 NodeMCU
 - MQ-135 Air Quality Sensor
-- MQ-2 Gas/Smoke Sensor
+- MQ-2 Gas/Smoke Sensor.
 - DHT11 Temperature and Humidity Sensor
 - 16x2 LCD Display
 - Buzzer
